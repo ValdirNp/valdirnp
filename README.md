@@ -9,7 +9,7 @@ Engenheiro de software sênior com mais de 10 anos de experiência, focado em ba
 
 ## O que estou fazendo agora
 
-- 💼 Engenheiro de Software Sênior na [Pravaler](https://www.pravaler.com.br), a maior fintech de financiamento estudantil do Brasil, no time de Modelagem de Negócio: análise de crédito e behavior, prateleira de produtos, acordos comerciais e compra de carteira.
+- 💼 Engenheiro de Software Sênior no [Pravaler](https://www.pravaler.com.br), a maior fintech de financiamento estudantil do Brasil, no time de Modelagem de Negócio: análise de crédito e behavior, prateleira de produtos, acordos comerciais e compra de carteira.
 - 🏗️ Participo das decisões arquiteturais de microsserviços de crédito (NestJS com arquitetura hexagonal) integrados a motores de decisão e bureaus de crédito.
 - 🎢 Nas horas vagas, desenvolvo o [Scream Counter](https://screamcounter.com.br), app para quem é fã de parques de diversão e montanhas-russas.
 
