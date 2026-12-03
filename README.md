@@ -58,18 +58,3 @@ Engenheiro de software sênior com mais de 10 anos de experiência, focado em ba
 🎓 MBA em Engenharia de Software (Anhembi Morumbi) · Bacharelado em Ciência da Computação (FEI)
 
 ---
-
-<details>
-<summary><h3>Sobre este repositório</h3></summary>
-
-Este repositório também é o código do meu site pessoal: one-page em Next.js (export estático), publicado em [valdirnp.dev](https://valdirnp.dev) pela Netlify.
-
-```bash
-npm install
-npm run dev     # desenvolvimento
-npm run build   # gera o export estático em out/
-```
-
-A configuração de deploy fica em `netlify.toml`. O conteúdo do site (perfil, experiência, skills, projetos e educação) fica em `src/data/`.
-
-</details>
